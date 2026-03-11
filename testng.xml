@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+	<test name="Scenario 1 - Product Search and Add to Cart">
+		<classes>
+			<class name="automationexr.tests.ProductSearchTest" />
+		</classes>
+	</test>
+	<test name="Scenario 2 - User Registration">
+		<classes>
+			<class name="automationexr.tests.UserRegistrationTest" />
+		</classes>
+	</test>
+	<test name="Scenario 3 - Registration Validations">
+		<classes>
+			<class name="automationexr.tests.RegistrationValidationTest" />
+		</classes>
+	</test>
+</suite> <!--
+Suite -->
